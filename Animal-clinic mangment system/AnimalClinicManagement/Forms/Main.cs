@@ -1,3 +1,5 @@
+using AnimalClinicManagement.Forms;
+
 namespace AnimalClinicManagement
 {
     public partial class Main : Form
@@ -16,6 +18,19 @@ namespace AnimalClinicManagement
             owners.Location = this.Location;
 
             owners.Show();
+
+            this.Hide();
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            Pets pets = new Pets();
+
+
+            pets.StartPosition = FormStartPosition.Manual;
+            pets.Location = this.Location;
+
+            pets.Show();
 
             this.Hide();
         }
