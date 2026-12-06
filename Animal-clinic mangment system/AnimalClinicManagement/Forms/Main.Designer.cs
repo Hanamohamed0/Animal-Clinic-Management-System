@@ -30,13 +30,18 @@
         {
             button1 = new Button();
             button2 = new Button();
+            button3 = new Button();
+            button4 = new Button();
+            button5 = new Button();
+            button6 = new Button();
+            button7 = new Button();
             SuspendLayout();
             // 
             // button1
             // 
-            button1.Location = new Point(223, 59);
+            button1.Location = new Point(212, 62);
             button1.Name = "button1";
-            button1.Size = new Size(144, 44);
+            button1.Size = new Size(267, 44);
             button1.TabIndex = 0;
             button1.Text = "Owners";
             button1.UseVisualStyleBackColor = true;
@@ -44,23 +49,74 @@
             // 
             // button2
             // 
-            button2.Location = new Point(149, 170);
+            button2.Location = new Point(212, 112);
             button2.Name = "button2";
-            button2.Size = new Size(134, 67);
+            button2.Size = new Size(267, 42);
             button2.TabIndex = 1;
             button2.Text = "Pets";
             button2.UseVisualStyleBackColor = true;
             button2.Click += button2_Click;
+            // 
+            // button3
+            // 
+            button3.Location = new Point(212, 160);
+            button3.Name = "button3";
+            button3.Size = new Size(267, 45);
+            button3.TabIndex = 2;
+            button3.Text = "Doctors ";
+            button3.UseVisualStyleBackColor = true;
+            button3.Click += button3_Click;
+            // 
+            // button4
+            // 
+            button4.Location = new Point(212, 211);
+            button4.Name = "button4";
+            button4.Size = new Size(267, 51);
+            button4.TabIndex = 3;
+            button4.Text = "Appointments";
+            button4.UseVisualStyleBackColor = true;
+            // 
+            // button5
+            // 
+            button5.Location = new Point(212, 268);
+            button5.Name = "button5";
+            button5.Size = new Size(267, 51);
+            button5.TabIndex = 4;
+            button5.Text = "Medical Records";
+            button5.UseVisualStyleBackColor = true;
+            // 
+            // button6
+            // 
+            button6.Location = new Point(212, 325);
+            button6.Name = "button6";
+            button6.Size = new Size(267, 48);
+            button6.TabIndex = 5;
+            button6.Text = "Billing";
+            button6.UseVisualStyleBackColor = true;
+            // 
+            // button7
+            // 
+            button7.Location = new Point(275, 398);
+            button7.Name = "button7";
+            button7.Size = new Size(144, 51);
+            button7.TabIndex = 6;
+            button7.Text = "Exist";
+            button7.UseVisualStyleBackColor = true;
             // 
             // Main
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(button7);
+            Controls.Add(button6);
+            Controls.Add(button5);
+            Controls.Add(button4);
+            Controls.Add(button3);
             Controls.Add(button2);
             Controls.Add(button1);
             Name = "Main";
-            Text = "Form1";
+            Text = "Animal Clinic Mangmant";
             ResumeLayout(false);
         }
 
@@ -68,5 +124,10 @@
 
         private Button button1;
         private Button button2;
+        private Button button3;
+        private Button button4;
+        private Button button5;
+        private Button button6;
+        private Button button7;
     }
 }

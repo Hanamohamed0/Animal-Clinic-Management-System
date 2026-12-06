@@ -34,5 +34,17 @@ namespace AnimalClinicManagement
 
             this.Hide();
         }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            Doctors doctors = new Doctors();
+
+
+            doctors.StartPosition = FormStartPosition.Manual;
+            doctors.Location = this.Location;
+            doctors.Show();
+
+            this.Hide();
+        }
     }
 }
