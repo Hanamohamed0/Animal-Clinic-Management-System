@@ -11,7 +11,7 @@ namespace AnimalClinicManagement
 
         private void button1_Click(object sender, EventArgs e)
         {
-            Owners owners = new Owners();
+            Owners owners = new Owners(this);
 
 
             owners.StartPosition = FormStartPosition.Manual;
@@ -42,9 +42,63 @@ namespace AnimalClinicManagement
 
             doctors.StartPosition = FormStartPosition.Manual;
             doctors.Location = this.Location;
+
+
             doctors.Show();
 
             this.Hide();
         }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+            Appointments appointments = new Appointments();
+
+
+            appointments.StartPosition = FormStartPosition.Manual;
+
+
+            appointments.Location = this.Location;
+
+            appointments.Show();
+
+            this.Hide();
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            MedicalRecords medicalRecords = new MedicalRecords();
+
+
+            medicalRecords.StartPosition = FormStartPosition.Manual;
+
+
+            medicalRecords.Location = this.Location;
+
+            medicalRecords.Show();
+
+            this.Hide();
+
+        }
+
+        private void button6_Click(object sender, EventArgs e)
+        {
+            Billing billing = new Billing();
+
+
+            billing.StartPosition = FormStartPosition.Manual;
+
+
+            billing.Location = this.Location;
+
+            billing.Show();
+
+            this.Hide();
+        }
+
+        private void button7_Click(object sender, EventArgs e)
+        { 
+            Application.Exit();
+        }
     }
-}
+    }
+

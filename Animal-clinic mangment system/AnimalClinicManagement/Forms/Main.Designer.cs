@@ -75,6 +75,7 @@
             button4.TabIndex = 3;
             button4.Text = "Appointments";
             button4.UseVisualStyleBackColor = true;
+            button4.Click += button4_Click;
             // 
             // button5
             // 
@@ -84,6 +85,7 @@
             button5.TabIndex = 4;
             button5.Text = "Medical Records";
             button5.UseVisualStyleBackColor = true;
+            button5.Click += button5_Click;
             // 
             // button6
             // 
@@ -93,6 +95,7 @@
             button6.TabIndex = 5;
             button6.Text = "Billing";
             button6.UseVisualStyleBackColor = true;
+            button6.Click += button6_Click;
             // 
             // button7
             // 
@@ -102,6 +105,7 @@
             button7.TabIndex = 6;
             button7.Text = "Exist";
             button7.UseVisualStyleBackColor = true;
+            button7.Click += button7_Click;
             // 
             // Main
             // 
