@@ -14,5 +14,10 @@ namespace AnimalClinicManagement.Forms
         {
             InitializeComponent();
         }
+
+        private void Pets_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
