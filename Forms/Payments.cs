@@ -8,9 +8,9 @@ using System.Windows.Forms;
 
 namespace AnimalClinicManagement.Forms
 {
-    public partial class Billing : Form
+    public partial class Payments : Form
     {
-        public Billing()
+        public Payments()
         {
             InitializeComponent();
         }

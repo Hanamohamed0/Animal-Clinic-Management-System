@@ -5,7 +5,7 @@
     <Compile Update="Forms\Appointments.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Forms\Billing.cs">
+    <Compile Update="Forms\Payments.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Forms\Doctors.cs">
@@ -20,7 +20,7 @@
     <Compile Update="Forms\Owners.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Forms\Pets.cs">
+    <Compile Update="Forms\New Pets.cs">
       <SubType>Form</SubType>
     </Compile>
   </ItemGroup>

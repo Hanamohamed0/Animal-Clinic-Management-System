@@ -1,6 +1,6 @@
 ﻿namespace AnimalClinicManagement.Forms
 {
-    partial class Billing
+    partial class Payments
     {
         /// <summary>
         /// Required designer variable.
