@@ -29,51 +29,53 @@
         private void InitializeComponent()
         {
             label1 = new Label();
-            button1 = new Button();
+            Next = new Button();
             label2 = new Label();
             label3 = new Label();
             label4 = new Label();
             label5 = new Label();
             label6 = new Label();
             label7 = new Label();
-            textBox1 = new TextBox();
-            textBox2 = new TextBox();
-            textBox3 = new TextBox();
-            comboBox1 = new ComboBox();
-            comboBox2 = new ComboBox();
-            button2 = new Button();
+            OwnerName = new TextBox();
+            Phone = new TextBox();
+            Address = new TextBox();
+            Pets = new ComboBox();
+            SPT = new ComboBox();
+            Add = new Button();
+            Accounts = new Label();
             SuspendLayout();
             // 
             // label1
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            label1.Location = new Point(19, 55);
+            label1.Location = new Point(24, 77);
+            label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
-            label1.Size = new Size(56, 21);
+            label1.Size = new Size(68, 28);
             label1.TabIndex = 0;
             label1.Text = "Name";
             label1.Click += label1_Click;
             // 
-            // button1
+            // Next
             // 
-            button1.BackColor = Color.FromArgb(156, 107, 152);
-            button1.Location = new Point(280, 374);
-            button1.Name = "button1";
-            button1.Size = new Size(200, 41);
-            button1.TabIndex = 1;
-            button1.Text = "Next";
-            button1.UseVisualStyleBackColor = false;
-            button1.Click += button1_Click;
+            Next.BackColor = Color.FromArgb(156, 107, 152);
+            Next.Location = new Point(360, 524);
+            Next.Margin = new Padding(4);
+            Next.Name = "Next";
+            Next.Size = new Size(257, 57);
+            Next.TabIndex = 1;
+            Next.Text = "Next";
+            Next.UseVisualStyleBackColor = false;
+            Next.Click += button1_Click;
             // 
             // label2
             // 
             label2.AutoSize = true;
             label2.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            label2.Location = new Point(18, 91);
-            label2.Margin = new Padding(2, 0, 2, 0);
+            label2.Location = new Point(23, 127);
             label2.Name = "label2";
-            label2.Size = new Size(59, 21);
+            label2.Size = new Size(71, 28);
             label2.TabIndex = 2;
             label2.Text = "Phone";
             // 
@@ -81,10 +83,9 @@
             // 
             label3.AutoSize = true;
             label3.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            label3.Location = new Point(19, 126);
-            label3.Margin = new Padding(2, 0, 2, 0);
+            label3.Location = new Point(24, 176);
             label3.Name = "label3";
-            label3.Size = new Size(70, 21);
+            label3.Size = new Size(87, 28);
             label3.TabIndex = 3;
             label3.Text = "Address";
             // 
@@ -93,10 +94,9 @@
             label4.AutoSize = true;
             label4.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
             label4.ForeColor = Color.FromArgb(156, 107, 152);
-            label4.Location = new Point(9, 162);
-            label4.Margin = new Padding(2, 0, 2, 0);
+            label4.Location = new Point(12, 227);
             label4.Name = "label4";
-            label4.Size = new Size(73, 21);
+            label4.Size = new Size(90, 28);
             label4.TabIndex = 4;
             label4.Text = "Services";
             // 
@@ -104,10 +104,9 @@
             // 
             label5.AutoSize = true;
             label5.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            label5.Location = new Point(28, 196);
-            label5.Margin = new Padding(2, 0, 2, 0);
+            label5.Location = new Point(36, 274);
             label5.Name = "label5";
-            label5.Size = new Size(42, 21);
+            label5.Size = new Size(51, 28);
             label5.TabIndex = 5;
             label5.Text = "Pets";
             // 
@@ -115,10 +114,9 @@
             // 
             label6.AutoSize = true;
             label6.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            label6.Location = new Point(25, 235);
-            label6.Margin = new Padding(2, 0, 2, 0);
+            label6.Location = new Point(32, 329);
             label6.Name = "label6";
-            label6.Size = new Size(44, 21);
+            label6.Size = new Size(54, 28);
             label6.TabIndex = 6;
             label6.Text = "S.P.T";
             // 
@@ -126,86 +124,92 @@
             // 
             label7.AutoSize = true;
             label7.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            label7.Location = new Point(25, 286);
-            label7.Margin = new Padding(2, 0, 2, 0);
+            label7.Location = new Point(32, 400);
             label7.Name = "label7";
-            label7.Size = new Size(130, 21);
+            label7.Size = new Size(162, 28);
             label7.TabIndex = 7;
             label7.Text = "NO.of accounts:";
             // 
-            // textBox1
+            // OwnerName
             // 
-            textBox1.Location = new Point(86, 49);
-            textBox1.Margin = new Padding(2, 2, 2, 2);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(631, 23);
-            textBox1.TabIndex = 8;
+            OwnerName.Location = new Point(111, 80);
+            OwnerName.Name = "OwnerName";
+            OwnerName.Size = new Size(810, 29);
+            OwnerName.TabIndex = 8;
             // 
-            // textBox2
+            // Phone
             // 
-            textBox2.Location = new Point(86, 86);
-            textBox2.Margin = new Padding(2, 2, 2, 2);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(631, 23);
-            textBox2.TabIndex = 9;
+            Phone.Location = new Point(111, 120);
+            Phone.Name = "Phone";
+            Phone.Size = new Size(810, 29);
+            Phone.TabIndex = 9;
             // 
-            // textBox3
+            // Address
             // 
-            textBox3.Location = new Point(86, 124);
-            textBox3.Margin = new Padding(2, 2, 2, 2);
-            textBox3.Name = "textBox3";
-            textBox3.Size = new Size(631, 23);
-            textBox3.TabIndex = 10;
+            Address.Location = new Point(111, 174);
+            Address.Name = "Address";
+            Address.Size = new Size(810, 29);
+            Address.TabIndex = 10;
             // 
-            // comboBox1
+            // Pets
             // 
-            comboBox1.FormattingEnabled = true;
-            comboBox1.Location = new Point(86, 191);
-            comboBox1.Margin = new Padding(2, 2, 2, 2);
-            comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(631, 23);
-            comboBox1.TabIndex = 11;
+            Pets.FormattingEnabled = true;
+            Pets.Location = new Point(111, 267);
+            Pets.Name = "Pets";
+            Pets.Size = new Size(810, 29);
+            Pets.TabIndex = 11;
             // 
-            // comboBox2
+            // SPT
             // 
-            comboBox2.FormattingEnabled = true;
-            comboBox2.Location = new Point(86, 229);
-            comboBox2.Margin = new Padding(2, 2, 2, 2);
-            comboBox2.Name = "comboBox2";
-            comboBox2.Size = new Size(631, 23);
-            comboBox2.TabIndex = 12;
+            SPT.FormattingEnabled = true;
+            SPT.Location = new Point(111, 321);
+            SPT.Name = "SPT";
+            SPT.Size = new Size(810, 29);
+            SPT.TabIndex = 12;
             // 
-            // button2
+            // Add
             // 
-            button2.BackColor = Color.FromArgb(156, 107, 152);
-            button2.Location = new Point(671, 278);
-            button2.Margin = new Padding(2, 2, 2, 2);
-            button2.Name = "button2";
-            button2.Size = new Size(101, 40);
-            button2.TabIndex = 13;
-            button2.Text = "Add";
-            button2.UseVisualStyleBackColor = false;
+            Add.BackColor = Color.FromArgb(156, 107, 152);
+            Add.Location = new Point(863, 389);
+            Add.Name = "Add";
+            Add.Size = new Size(130, 56);
+            Add.TabIndex = 13;
+            Add.Text = "Add";
+            Add.UseVisualStyleBackColor = false;
+            Add.Click += Add_Click;
+            // 
+            // Accounts
+            // 
+            Accounts.AutoSize = true;
+            Accounts.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            Accounts.Location = new Point(189, 400);
+            Accounts.Name = "Accounts";
+            Accounts.Size = new Size(24, 28);
+            Accounts.TabIndex = 14;
+            Accounts.Text = "0";
             // 
             // Owners
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(9F, 21F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.LavenderBlush;
-            ClientSize = new Size(800, 450);
-            Controls.Add(button2);
-            Controls.Add(comboBox2);
-            Controls.Add(comboBox1);
-            Controls.Add(textBox3);
-            Controls.Add(textBox2);
-            Controls.Add(textBox1);
+            ClientSize = new Size(1029, 630);
+            Controls.Add(Accounts);
+            Controls.Add(Add);
+            Controls.Add(SPT);
+            Controls.Add(Pets);
+            Controls.Add(Address);
+            Controls.Add(Phone);
+            Controls.Add(OwnerName);
             Controls.Add(label7);
             Controls.Add(label6);
             Controls.Add(label5);
             Controls.Add(label4);
             Controls.Add(label3);
             Controls.Add(label2);
-            Controls.Add(button1);
+            Controls.Add(Next);
             Controls.Add(label1);
+            Margin = new Padding(4);
             Name = "Owners";
             Text = "Owners";
             Load += Owners_Load;
@@ -216,18 +220,19 @@
         #endregion
 
         private Label label1;
-        private Button button1;
+        private Button Next;
         private Label label2;
         private Label label3;
         private Label label4;
         private Label label5;
         private Label label6;
         private Label label7;
-        private TextBox textBox1;
-        private TextBox textBox2;
-        private TextBox textBox3;
-        private ComboBox comboBox1;
-        private ComboBox comboBox2;
-        private Button button2;
+        private TextBox OwnerName;
+        private TextBox Phone;
+        private TextBox Address;
+        private ComboBox Pets;
+        private ComboBox SPT;
+        private Button Add;
+        private Label Accounts;
     }
 }
