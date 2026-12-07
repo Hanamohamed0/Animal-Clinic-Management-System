@@ -82,9 +82,14 @@
             comboBox3.BackColor = Color.Lavender;
             comboBox3.DropDownStyle = ComboBoxStyle.DropDownList;
             comboBox3.FormattingEnabled = true;
+<<<<<<< HEAD
             comboBox3.Items.AddRange(new object[] { "Cat", "Dog", "Bird", " Other" });
             comboBox3.Location = new Point(114, 438);
             comboBox3.Margin = new Padding(4, 4, 4, 4);
+=======
+            comboBox3.Items.AddRange(new object[] { "Cat", "Dog", "Bird", "Fish", "Rabbit", " Other" });
+            comboBox3.Location = new Point(113, 313);
+>>>>>>> 771b4fd0db907833cee4e1166f84deab9379038f
             comboBox3.Name = "comboBox3";
             comboBox3.Size = new Size(696, 28);
             comboBox3.TabIndex = 17;
@@ -94,9 +99,14 @@
             comboBox2.BackColor = Color.Lavender;
             comboBox2.DropDownStyle = ComboBoxStyle.DropDownList;
             comboBox2.FormattingEnabled = true;
+<<<<<<< HEAD
             comboBox2.Items.AddRange(new object[] { "Grooming", " Treatment", "Vaccination" });
             comboBox2.Location = new Point(114, 391);
             comboBox2.Margin = new Padding(4, 4, 4, 4);
+=======
+            comboBox2.Items.AddRange(new object[] { "Grooming", " Treatment", "Vaccination", "Checkup", "Other" });
+            comboBox2.Location = new Point(113, 279);
+>>>>>>> 771b4fd0db907833cee4e1166f84deab9379038f
             comboBox2.Name = "comboBox2";
             comboBox2.Size = new Size(696, 28);
             comboBox2.TabIndex = 16;
@@ -279,10 +289,16 @@
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI Emoji", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.Purple;
+<<<<<<< HEAD
             label1.Location = new Point(0, 13);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(158, 40);
+=======
+            label1.Location = new Point(0, 9);
+            label1.Name = "label1";
+            label1.Size = new Size(129, 32);
+>>>>>>> 771b4fd0db907833cee4e1166f84deab9379038f
             label1.TabIndex = 1;
             label1.Text = " New Pets\r\n";
             // 
