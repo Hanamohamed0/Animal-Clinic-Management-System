@@ -1,4 +1,5 @@
-﻿using System;
+﻿using AnimalClinicManagement.Forms;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -19,11 +20,10 @@ namespace AnimalClinicManagement
         {
             InitializeComponent();   // لازم يكون أول سطر
             mainForm = main;
-            Pets.Items.AddRange(new object[] { "Cat", "Dog", "Bird", "Rabbit" });
-            SPT.Items.AddRange(new object[] { "Grooming", "Vaccination", "Checkup", "Boarding" });
+            Pets.Items.AddRange(new object[] { "Cat", "Dog", "Bird", "Rabbit" ,"fish","other"});
+            SPT.Items.AddRange(new object[] { "Grooming", "Vaccination", "Checkup", "treatment","other" });
 
-            InitializeComponent();
-            mainForm = main;
+
         }
 
         private void label1_Click(object sender, EventArgs e)
@@ -38,9 +38,21 @@ namespace AnimalClinicManagement
 
         private void button1_Click(object sender, EventArgs e)
         {
-            mainForm.Location = this.Location;
-            mainForm.Show();
+            if (OwnersList.Count == 0)
+            {
+                MessageBox.Show("Please add an account first.");
+                return;
+            }
+
+            Owner last = OwnersList[OwnersList.Count - 1];   // آخر عميل اتضاف
+
+            // كتبنا الاسم كامل عشان فيه قايمة اسمها Pets كمان
+            var petsForm = new Pets (mainForm);
+            petsForm.SetOwner(last.Name, last.Phone);
+            petsForm.Location = this.Location;
+            petsForm.Show();
             this.Close();
+            
         }
 
         private void Add_Click(object sender, EventArgs e)
@@ -60,8 +72,8 @@ namespace AnimalClinicManagement
 
             OwnersList.Add(new Owner(OwnerName.Text.Trim(), Phone.Text.Trim(),
                          Address.Text.Trim(), Pets.Text, SPT.Text));
-
-            label7.Text = "NO.of accounts: " + OwnersList.Count;   // label العدد
+            Accounts.Text = OwnersList.Count.ToString();   // غيري label7 لاسم label الصفر
+            
             MessageBox.Show("Account added successfully.");
 
             OwnerName.Clear();
@@ -70,6 +82,11 @@ namespace AnimalClinicManagement
             Pets.SelectedIndex = -1;
             SPT.SelectedIndex = -1;
             OwnerName.Focus();
+        }
+
+        private void OwnerName_TextChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }
