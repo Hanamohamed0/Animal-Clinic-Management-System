@@ -46,8 +46,8 @@
             label5 = new Label();
             label4 = new Label();
             label3 = new Label();
-            label1 = new Label();
             label2 = new Label();
+            label1 = new Label();
             panel1.SuspendLayout();
             SuspendLayout();
             // 
@@ -83,7 +83,7 @@
             comboBox3.BackColor = Color.Lavender;
             comboBox3.DropDownStyle = ComboBoxStyle.DropDownList;
             comboBox3.FormattingEnabled = true;
-            comboBox3.Items.AddRange(new object[] { "Cat", "Dog", "Bird", " Other" });
+            comboBox3.Items.AddRange(new object[] { "Cat", "Dog", "Bird", "Fish", "Rabbit", " Other" });
             comboBox3.Location = new Point(113, 313);
             comboBox3.Name = "comboBox3";
             comboBox3.Size = new Size(121, 23);
@@ -94,7 +94,7 @@
             comboBox2.BackColor = Color.Lavender;
             comboBox2.DropDownStyle = ComboBoxStyle.DropDownList;
             comboBox2.FormattingEnabled = true;
-            comboBox2.Items.AddRange(new object[] { "Grooming", " Treatment", "Vaccination" });
+            comboBox2.Items.AddRange(new object[] { "Grooming", " Treatment", "Vaccination", "Checkup", "Other" });
             comboBox2.Location = new Point(113, 279);
             comboBox2.Name = "comboBox2";
             comboBox2.Size = new Size(121, 23);
@@ -246,17 +246,6 @@
             label3.TabIndex = 1;
             label3.Text = "Name";
             // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Font = new Font("Segoe UI Emoji", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.ForeColor = Color.Purple;
-            label1.Location = new Point(0, 9);
-            label1.Name = "label1";
-            label1.Size = new Size(129, 32);
-            label1.TabIndex = 1;
-            label1.Text = " New Pets\r\n";
-            // 
             // label2
             // 
             label2.AutoSize = true;
@@ -267,6 +256,17 @@
             label2.Size = new Size(203, 21);
             label2.TabIndex = 0;
             label2.Text = "Owner's info (auto-filled)";
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI Emoji", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.ForeColor = Color.Purple;
+            label1.Location = new Point(0, 9);
+            label1.Name = "label1";
+            label1.Size = new Size(129, 32);
+            label1.TabIndex = 1;
+            label1.Text = " New Pets\r\n";
             // 
             // Pets
             // 
