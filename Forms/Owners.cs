@@ -22,8 +22,7 @@ namespace AnimalClinicManagement
             Pets.Items.AddRange(new object[] { "Cat", "Dog", "Bird", "Rabbit" });
             SPT.Items.AddRange(new object[] { "Grooming", "Vaccination", "Checkup", "Boarding" });
 
-            InitializeComponent();
-            mainForm = main;
+            
         }
 
         private void label1_Click(object sender, EventArgs e)
