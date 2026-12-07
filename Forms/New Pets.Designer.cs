@@ -34,8 +34,6 @@
             comboBox1 = new ComboBox();
             textBox4 = new TextBox();
             textBox3 = new TextBox();
-            button2 = new Button();
-            button1 = new Button();
             label10 = new Label();
             label9 = new Label();
             label8 = new Label();
@@ -47,6 +45,8 @@
             label4 = new Label();
             label3 = new Label();
             label2 = new Label();
+            button2 = new Button();
+            button1 = new Button();
             label1 = new Label();
             panel1.SuspendLayout();
             SuspendLayout();
@@ -72,7 +72,7 @@
             panel1.Controls.Add(label2);
             panel1.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
             panel1.Location = new Point(28, 67);
-            panel1.Margin = new Padding(4, 4, 4, 4);
+            panel1.Margin = new Padding(4);
             panel1.Name = "panel1";
             panel1.Size = new Size(954, 506);
             panel1.TabIndex = 0;
@@ -82,14 +82,9 @@
             comboBox3.BackColor = Color.Lavender;
             comboBox3.DropDownStyle = ComboBoxStyle.DropDownList;
             comboBox3.FormattingEnabled = true;
-<<<<<<< HEAD
-            comboBox3.Items.AddRange(new object[] { "Cat", "Dog", "Bird", " Other" });
-            comboBox3.Location = new Point(114, 438);
-            comboBox3.Margin = new Padding(4, 4, 4, 4);
-=======
-            comboBox3.Items.AddRange(new object[] { "Cat", "Dog", "Bird", "Fish", "Rabbit", " Other" });
-            comboBox3.Location = new Point(113, 313);
->>>>>>> 771b4fd0db907833cee4e1166f84deab9379038f
+            comboBox3.Items.AddRange(new object[] { "Cat", "Dog", "Bird", " Other", "Cat", "Dog", "Bird", "Fish", "Rabbit", " Other" });
+            comboBox3.Location = new Point(113, 391);
+            comboBox3.Margin = new Padding(4);
             comboBox3.Name = "comboBox3";
             comboBox3.Size = new Size(696, 28);
             comboBox3.TabIndex = 17;
@@ -99,14 +94,9 @@
             comboBox2.BackColor = Color.Lavender;
             comboBox2.DropDownStyle = ComboBoxStyle.DropDownList;
             comboBox2.FormattingEnabled = true;
-<<<<<<< HEAD
-            comboBox2.Items.AddRange(new object[] { "Grooming", " Treatment", "Vaccination" });
-            comboBox2.Location = new Point(114, 391);
-            comboBox2.Margin = new Padding(4, 4, 4, 4);
-=======
-            comboBox2.Items.AddRange(new object[] { "Grooming", " Treatment", "Vaccination", "Checkup", "Other" });
-            comboBox2.Location = new Point(113, 279);
->>>>>>> 771b4fd0db907833cee4e1166f84deab9379038f
+            comboBox2.Items.AddRange(new object[] { "Grooming", " Treatment", "Vaccination", "Grooming", " Treatment", "Vaccination", "Checkup", "Other" });
+            comboBox2.Location = new Point(114, 344);
+            comboBox2.Margin = new Padding(4);
             comboBox2.Name = "comboBox2";
             comboBox2.Size = new Size(696, 28);
             comboBox2.TabIndex = 16;
@@ -117,8 +107,8 @@
             comboBox1.DropDownStyle = ComboBoxStyle.DropDownList;
             comboBox1.FormattingEnabled = true;
             comboBox1.Items.AddRange(new object[] { "Male", "Female" });
-            comboBox1.Location = new Point(114, 340);
-            comboBox1.Margin = new Padding(4, 4, 4, 4);
+            comboBox1.Location = new Point(114, 442);
+            comboBox1.Margin = new Padding(4);
             comboBox1.Name = "comboBox1";
             comboBox1.Size = new Size(696, 28);
             comboBox1.TabIndex = 15;
@@ -127,7 +117,7 @@
             // 
             textBox4.BackColor = Color.Lavender;
             textBox4.Location = new Point(114, 283);
-            textBox4.Margin = new Padding(4, 4, 4, 4);
+            textBox4.Margin = new Padding(4);
             textBox4.Name = "textBox4";
             textBox4.Size = new Size(696, 28);
             textBox4.TabIndex = 14;
@@ -136,34 +126,10 @@
             // 
             textBox3.BackColor = Color.Lavender;
             textBox3.Location = new Point(114, 234);
-            textBox3.Margin = new Padding(4, 4, 4, 4);
+            textBox3.Margin = new Padding(4);
             textBox3.Name = "textBox3";
             textBox3.Size = new Size(696, 28);
             textBox3.TabIndex = 13;
-            // 
-            // button2
-            // 
-            button2.BackColor = Color.FromArgb(157, 107, 152);
-            button2.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            button2.Location = new Point(793, 594);
-            button2.Margin = new Padding(4, 4, 4, 4);
-            button2.Name = "button2";
-            button2.Size = new Size(202, 55);
-            button2.TabIndex = 12;
-            button2.Text = "Next>";
-            button2.UseVisualStyleBackColor = false;
-            // 
-            // button1
-            // 
-            button1.BackColor = Color.FromArgb(157, 107, 152);
-            button1.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            button1.Location = new Point(71, 594);
-            button1.Margin = new Padding(4, 4, 4, 4);
-            button1.Name = "button1";
-            button1.Size = new Size(208, 55);
-            button1.TabIndex = 11;
-            button1.Text = "< Back";
-            button1.UseVisualStyleBackColor = false;
             // 
             // label10
             // 
@@ -224,7 +190,7 @@
             // 
             textBox2.BackColor = Color.Lavender;
             textBox2.Location = new Point(114, 115);
-            textBox2.Margin = new Padding(4, 4, 4, 4);
+            textBox2.Margin = new Padding(4);
             textBox2.Name = "textBox2";
             textBox2.Size = new Size(696, 28);
             textBox2.TabIndex = 5;
@@ -233,7 +199,7 @@
             // 
             textBox1.BackColor = Color.Lavender;
             textBox1.Location = new Point(114, 69);
-            textBox1.Margin = new Padding(4, 4, 4, 4);
+            textBox1.Margin = new Padding(4);
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(696, 28);
             textBox1.TabIndex = 4;
@@ -284,21 +250,39 @@
             label2.TabIndex = 0;
             label2.Text = "Owner's info (auto-filled)";
             // 
+            // button2
+            // 
+            button2.BackColor = Color.FromArgb(157, 107, 152);
+            button2.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            button2.Location = new Point(793, 594);
+            button2.Margin = new Padding(4);
+            button2.Name = "button2";
+            button2.Size = new Size(202, 55);
+            button2.TabIndex = 12;
+            button2.Text = "Next>";
+            button2.UseVisualStyleBackColor = false;
+            // 
+            // button1
+            // 
+            button1.BackColor = Color.FromArgb(157, 107, 152);
+            button1.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            button1.Location = new Point(71, 594);
+            button1.Margin = new Padding(4);
+            button1.Name = "button1";
+            button1.Size = new Size(208, 55);
+            button1.TabIndex = 11;
+            button1.Text = "< Back";
+            button1.UseVisualStyleBackColor = false;
+            // 
             // label1
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI Emoji", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.Purple;
-<<<<<<< HEAD
-            label1.Location = new Point(0, 13);
+            label1.Location = new Point(0, 9);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(158, 40);
-=======
-            label1.Location = new Point(0, 9);
-            label1.Name = "label1";
-            label1.Size = new Size(129, 32);
->>>>>>> 771b4fd0db907833cee4e1166f84deab9379038f
             label1.TabIndex = 1;
             label1.Text = " New Pets\r\n";
             // 
