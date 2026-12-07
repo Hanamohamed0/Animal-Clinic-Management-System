@@ -71,8 +71,7 @@
             panel1.Controls.Add(label3);
             panel1.Controls.Add(label2);
             panel1.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
-            panel1.Location = new Point(28, 67);
-            panel1.Margin = new Padding(4);
+            panel1.Location = new Point(22, 44);
             panel1.Name = "panel1";
             panel1.Size = new Size(954, 506);
             panel1.TabIndex = 0;
@@ -130,6 +129,28 @@
             textBox3.Name = "textBox3";
             textBox3.Size = new Size(696, 28);
             textBox3.TabIndex = 13;
+            // 
+            // button2
+            // 
+            button2.BackColor = Color.FromArgb(157, 107, 152);
+            button2.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            button2.Location = new Point(624, 359);
+            button2.Name = "button2";
+            button2.Size = new Size(75, 39);
+            button2.TabIndex = 12;
+            button2.Text = "Next>";
+            button2.UseVisualStyleBackColor = false;
+            // 
+            // button1
+            // 
+            button1.BackColor = Color.FromArgb(157, 107, 152);
+            button1.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            button1.Location = new Point(17, 359);
+            button1.Name = "button1";
+            button1.Size = new Size(75, 39);
+            button1.TabIndex = 11;
+            button1.Text = "< Back";
+            button1.UseVisualStyleBackColor = false;
             // 
             // label10
             // 
@@ -279,8 +300,7 @@
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI Emoji", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.Purple;
-            label1.Location = new Point(0, 9);
-            label1.Margin = new Padding(4, 0, 4, 0);
+            label1.Location = new Point(6, 9);
             label1.Name = "label1";
             label1.Size = new Size(158, 40);
             label1.TabIndex = 1;
