@@ -68,7 +68,7 @@
             button6.Name = "button6";
             button6.Size = new Size(361, 44);
             button6.TabIndex = 5;
-            button6.Text = "Pyment";
+            button6.Text = "Payment";
             button6.UseVisualStyleBackColor = false;
             button6.Click += button6_Click;
             // 
@@ -92,9 +92,9 @@
             label1.ForeColor = Color.Purple;
             label1.Location = new Point(192, 28);
             label1.Name = "label1";
-            label1.Size = new Size(305, 37);
+            label1.Size = new Size(319, 37);
             label1.TabIndex = 7;
-            label1.Text = "Welcom,Animal Clinc ♥";
+            label1.Text = "Welcome,Animal Clinc ♥";
             // 
             // Main
             // 
