@@ -82,7 +82,7 @@ namespace AnimalClinicManagement
 
         private void button6_Click(object sender, EventArgs e)
         {
-            Billing billing = new Billing();
+            Payments billing = new Payments();
 
 
             billing.StartPosition = FormStartPosition.Manual;
