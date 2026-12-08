@@ -53,10 +53,9 @@
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            label1.Location = new Point(63, 69);
-            label1.Margin = new Padding(4, 0, 4, 0);
+            label1.Location = new Point(49, 49);
             label1.Name = "label1";
-            label1.Size = new Size(68, 28);
+            label1.Size = new Size(56, 21);
             label1.TabIndex = 0;
             label1.Text = "Name";
             label1.Click += label1_Click;
@@ -65,10 +64,9 @@
             // 
             Next.BackColor = Color.FromArgb(156, 107, 152);
             Next.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            Next.Location = new Point(748, 560);
-            Next.Margin = new Padding(4);
+            Next.Location = new Point(582, 400);
             Next.Name = "Next";
-            Next.Size = new Size(220, 46);
+            Next.Size = new Size(171, 33);
             Next.TabIndex = 1;
             Next.Text = "Next>";
             Next.UseVisualStyleBackColor = false;
@@ -78,9 +76,10 @@
             // 
             label2.AutoSize = true;
             label2.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            label2.Location = new Point(63, 110);
+            label2.Location = new Point(49, 79);
+            label2.Margin = new Padding(2, 0, 2, 0);
             label2.Name = "label2";
-            label2.Size = new Size(71, 28);
+            label2.Size = new Size(59, 21);
             label2.TabIndex = 2;
             label2.Text = "Phone";
             // 
@@ -88,9 +87,10 @@
             // 
             label3.AutoSize = true;
             label3.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            label3.Location = new Point(49, 156);
+            label3.Location = new Point(38, 111);
+            label3.Margin = new Padding(2, 0, 2, 0);
             label3.Name = "label3";
-            label3.Size = new Size(87, 28);
+            label3.Size = new Size(70, 21);
             label3.TabIndex = 3;
             label3.Text = "Address";
             // 
@@ -99,9 +99,10 @@
             label4.AutoSize = true;
             label4.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
             label4.ForeColor = Color.FromArgb(156, 107, 152);
-            label4.Location = new Point(29, 222);
+            label4.Location = new Point(23, 159);
+            label4.Margin = new Padding(2, 0, 2, 0);
             label4.Name = "label4";
-            label4.Size = new Size(90, 28);
+            label4.Size = new Size(73, 21);
             label4.TabIndex = 4;
             label4.Text = "Services";
             // 
@@ -109,9 +110,10 @@
             // 
             label5.AutoSize = true;
             label5.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            label5.Location = new Point(63, 268);
+            label5.Location = new Point(49, 191);
+            label5.Margin = new Padding(2, 0, 2, 0);
             label5.Name = "label5";
-            label5.Size = new Size(51, 28);
+            label5.Size = new Size(42, 21);
             label5.TabIndex = 5;
             label5.Text = "Pets";
             // 
@@ -119,9 +121,10 @@
             // 
             label6.AutoSize = true;
             label6.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            label6.Location = new Point(63, 313);
+            label6.Location = new Point(49, 224);
+            label6.Margin = new Padding(2, 0, 2, 0);
             label6.Name = "label6";
-            label6.Size = new Size(54, 28);
+            label6.Size = new Size(44, 21);
             label6.TabIndex = 6;
             label6.Text = "S.P.T";
             // 
@@ -129,61 +132,68 @@
             // 
             label7.AutoSize = true;
             label7.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            label7.Location = new Point(20, 394);
+            label7.Location = new Point(16, 281);
+            label7.Margin = new Padding(2, 0, 2, 0);
             label7.Name = "label7";
-            label7.Size = new Size(162, 28);
+            label7.Size = new Size(130, 21);
             label7.TabIndex = 7;
             label7.Text = "NO.of accounts:";
             // 
             // OwnerName
             // 
             OwnerName.BackColor = Color.Lavender;
-            OwnerName.Location = new Point(142, 68);
+            OwnerName.Location = new Point(110, 49);
+            OwnerName.Margin = new Padding(2, 2, 2, 2);
             OwnerName.Name = "OwnerName";
-            OwnerName.Size = new Size(598, 29);
+            OwnerName.Size = new Size(466, 23);
             OwnerName.TabIndex = 8;
             // 
             // Phone
             // 
             Phone.BackColor = Color.Lavender;
-            Phone.Location = new Point(142, 109);
+            Phone.Location = new Point(110, 78);
+            Phone.Margin = new Padding(2, 2, 2, 2);
             Phone.Name = "Phone";
-            Phone.Size = new Size(598, 29);
+            Phone.Size = new Size(466, 23);
             Phone.TabIndex = 9;
             // 
             // Address
             // 
             Address.BackColor = Color.Lavender;
-            Address.Location = new Point(142, 155);
+            Address.Location = new Point(110, 111);
+            Address.Margin = new Padding(2, 2, 2, 2);
             Address.Name = "Address";
-            Address.Size = new Size(598, 29);
+            Address.Size = new Size(466, 23);
             Address.TabIndex = 10;
             // 
             // Pets
             // 
             Pets.BackColor = Color.Lavender;
             Pets.FormattingEnabled = true;
-            Pets.Location = new Point(142, 267);
+            Pets.Location = new Point(110, 191);
+            Pets.Margin = new Padding(2, 2, 2, 2);
             Pets.Name = "Pets";
-            Pets.Size = new Size(598, 29);
+            Pets.Size = new Size(466, 23);
             Pets.TabIndex = 11;
             // 
             // SPT
             // 
             SPT.BackColor = Color.Lavender;
             SPT.FormattingEnabled = true;
-            SPT.Location = new Point(142, 312);
+            SPT.Location = new Point(110, 223);
+            SPT.Margin = new Padding(2, 2, 2, 2);
             SPT.Name = "SPT";
-            SPT.Size = new Size(598, 29);
+            SPT.Size = new Size(466, 23);
             SPT.TabIndex = 12;
             // 
             // Add
             // 
             Add.BackColor = Color.FromArgb(156, 107, 152);
             Add.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            Add.Location = new Point(667, 382);
+            Add.Location = new Point(519, 273);
+            Add.Margin = new Padding(2, 2, 2, 2);
             Add.Name = "Add";
-            Add.Size = new Size(130, 56);
+            Add.Size = new Size(101, 40);
             Add.TabIndex = 13;
             Add.Text = "Add";
             Add.UseVisualStyleBackColor = false;
@@ -193,9 +203,10 @@
             // 
             Accounts.AutoSize = true;
             Accounts.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            Accounts.Location = new Point(201, 394);
+            Accounts.Location = new Point(156, 281);
+            Accounts.Margin = new Padding(2, 0, 2, 0);
             Accounts.Name = "Accounts";
-            Accounts.Size = new Size(24, 28);
+            Accounts.Size = new Size(19, 21);
             Accounts.TabIndex = 14;
             Accounts.Text = "0";
             // 
@@ -217,9 +228,10 @@
             panel1.Controls.Add(label6);
             panel1.Controls.Add(Phone);
             panel1.Controls.Add(label7);
-            panel1.Location = new Point(64, 32);
+            panel1.Location = new Point(50, 23);
+            panel1.Margin = new Padding(2, 2, 2, 2);
             panel1.Name = "panel1";
-            panel1.Size = new Size(846, 489);
+            panel1.Size = new Size(658, 349);
             panel1.TabIndex = 15;
             // 
             // label8
@@ -227,9 +239,10 @@
             label8.AutoSize = true;
             label8.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
             label8.ForeColor = Color.FromArgb(157, 107, 152);
-            label8.Location = new Point(20, 20);
+            label8.Location = new Point(16, 14);
+            label8.Margin = new Padding(2, 0, 2, 0);
             label8.Name = "label8";
-            label8.Size = new Size(138, 28);
+            label8.Size = new Size(110, 21);
             label8.TabIndex = 15;
             label8.Text = "Owner's info ";
             // 
@@ -237,23 +250,24 @@
             // 
             button1.BackColor = Color.FromArgb(157, 107, 152);
             button1.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            button1.Location = new Point(42, 560);
+            button1.Location = new Point(33, 400);
+            button1.Margin = new Padding(2, 2, 2, 2);
             button1.Name = "button1";
-            button1.Size = new Size(259, 46);
+            button1.Size = new Size(201, 33);
             button1.TabIndex = 16;
             button1.Text = "< Back";
             button1.UseVisualStyleBackColor = false;
+            button1.Click += button1_Click_1;
             // 
             // Owners
             // 
-            AutoScaleDimensions = new SizeF(9F, 21F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.LavenderBlush;
-            ClientSize = new Size(1029, 630);
+            ClientSize = new Size(800, 450);
             Controls.Add(button1);
             Controls.Add(panel1);
             Controls.Add(Next);
-            Margin = new Padding(4);
             Name = "Owners";
             Text = "Owners";
             Load += Owners_Load;

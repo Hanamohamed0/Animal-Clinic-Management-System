@@ -18,10 +18,10 @@ namespace AnimalClinicManagement
         public Owners(Main main)
 
         {
-            InitializeComponent();   // لازم يكون أول سطر
+            InitializeComponent();   
             mainForm = main;
-            Pets.Items.AddRange(new object[] { "Cat", "Dog", "Bird", "Rabbit" ,"fish","other"});
-            SPT.Items.AddRange(new object[] { "Grooming", "Vaccination", "Checkup", "treatment","other" });
+            Pets.Items.AddRange(new object[] { "Cat", "Dog", "Bird", "Rabbit", "fish", "other" });
+            SPT.Items.AddRange(new object[] { "Grooming", "Vaccination", "Checkup", "treatment", "other" });
 
 
         }
@@ -44,15 +44,15 @@ namespace AnimalClinicManagement
                 return;
             }
 
-            Owner last = OwnersList[OwnersList.Count - 1];   // آخر عميل اتضاف
+            Owner last = OwnersList[OwnersList.Count - 1];   
 
-            // كتبنا الاسم كامل عشان فيه قايمة اسمها Pets كمان
-            var petsForm = new Pets (mainForm);
+          
+            var petsForm = new Pets(mainForm);
             petsForm.SetOwner(last.Name, last.Phone);
             petsForm.Location = this.Location;
             petsForm.Show();
             this.Close();
-            
+
         }
 
         private void Add_Click(object sender, EventArgs e)
@@ -73,7 +73,7 @@ namespace AnimalClinicManagement
             OwnersList.Add(new Owner(OwnerName.Text.Trim(), Phone.Text.Trim(),
                          Address.Text.Trim(), Pets.Text, SPT.Text));
             Accounts.Text = OwnersList.Count.ToString();   // غيري label7 لاسم label الصفر
-            
+
             MessageBox.Show("Account added successfully.");
 
             OwnerName.Clear();
@@ -85,6 +85,11 @@ namespace AnimalClinicManagement
         }
 
         private void OwnerName_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button1_Click_1(object sender, EventArgs e)
         {
 
         }

@@ -24,7 +24,7 @@ namespace AnimalClinicManagement
 
         private void button2_Click(object sender, EventArgs e)
         {
-            Pets pets = new Pets();
+            Pets pets = new Pets(this);
 
 
             pets.StartPosition = FormStartPosition.Manual;
@@ -34,10 +34,10 @@ namespace AnimalClinicManagement
 
             this.Hide();
         }
-           
+
         private void button6_Click(object sender, EventArgs e)
         {
-            Payments billing = new Payments();
+            Payments billing = new Payments(this);
 
 
             billing.StartPosition = FormStartPosition.Manual;
@@ -51,9 +51,14 @@ namespace AnimalClinicManagement
         }
 
         private void button7_Click(object sender, EventArgs e)
-        { 
+        {
             Application.Exit();
         }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
-    }
+}
 

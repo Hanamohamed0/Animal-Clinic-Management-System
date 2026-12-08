@@ -1,7 +1,7 @@
-﻿using AnimalClinicManagement;
+﻿using System.Collections.Generic;
 using System;                           
 
-namespace PetClinicApp
+namespace AnimalClinicManagement
 {
     public class Pet
     {
