@@ -1,0 +1,290 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|d:\\github\u0027s menna projects\\animal-clinic-management-system\\forms\\owners.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|solutionrelative:forms\\owners.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|d:\\github\u0027s menna projects\\animal-clinic-management-system\\clinicrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|solutionrelative:clinicrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|d:\\github\u0027s menna projects\\animal-clinic-management-system\\pet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|solutionrelative:pet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|d:\\github\u0027s menna projects\\animal-clinic-management-system\\forms\\payments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|solutionrelative:forms\\payments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|d:\\github\u0027s menna projects\\animal-clinic-management-system\\forms\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|solutionrelative:forms\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|d:\\github\u0027s menna projects\\animal-clinic-management-system\\forms\\pets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|solutionrelative:forms\\pets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|d:\\github\u0027s menna projects\\animal-clinic-management-system\\forms\\pets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|solutionrelative:forms\\pets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|d:\\github\u0027s menna projects\\animal-clinic-management-system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\forms\\payments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|solutionrelative:forms\\payments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|d:\\github\u0027s menna projects\\animal-clinic-management-system\\pricelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|solutionrelative:pricelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|d:\\github\u0027s menna projects\\animal-clinic-management-system\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|solutionrelative:owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|d:\\github\u0027s menna projects\\animal-clinic-management-system\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|solutionrelative:payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|d:\\github\u0027s menna projects\\animal-clinic-management-system\\forms\\pets.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|solutionrelative:forms\\pets.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\forms\\owners.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|solutionrelative:forms\\owners.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\forms\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{56A8003B-6A6B-8F97-8DAE-55DEF4C8304B}|AnimalClinicManagement.csproj|solutionrelative:forms\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Payment.cs",
+              "RelativeDocumentMoniker": "Payment.cs",
+              "ToolTip": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Payment.cs",
+              "RelativeToolTip": "Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T11:15:10.539Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Owners.cs",
+              "DocumentMoniker": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Forms\\Owners.cs",
+              "RelativeDocumentMoniker": "Forms\\Owners.cs",
+              "ToolTip": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Forms\\Owners.cs",
+              "RelativeToolTip": "Forms\\Owners.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:56:09.186Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClinicRepository.cs",
+              "DocumentMoniker": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\ClinicRepository.cs",
+              "RelativeDocumentMoniker": "ClinicRepository.cs",
+              "ToolTip": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\ClinicRepository.cs",
+              "RelativeToolTip": "ClinicRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:30:31.772Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:22:45.017Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Owner.cs",
+              "DocumentMoniker": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Owner.cs",
+              "RelativeDocumentMoniker": "Owner.cs",
+              "ToolTip": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Owner.cs",
+              "RelativeToolTip": "Owner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:22:51.648Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PriceList.cs",
+              "DocumentMoniker": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\PriceList.cs",
+              "RelativeDocumentMoniker": "PriceList.cs",
+              "ToolTip": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\PriceList.cs",
+              "RelativeToolTip": "PriceList.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:21:38.45Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Pets.cs",
+              "DocumentMoniker": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Forms\\Pets.cs",
+              "RelativeDocumentMoniker": "Forms\\Pets.cs",
+              "ToolTip": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Forms\\Pets.cs",
+              "RelativeToolTip": "Forms\\Pets.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T16:43:25.974Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Pets.cs [Design]",
+              "DocumentMoniker": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Forms\\Pets.cs",
+              "RelativeDocumentMoniker": "Forms\\Pets.cs",
+              "ToolTip": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Forms\\Pets.cs [Design]",
+              "RelativeToolTip": "Forms\\Pets.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T13:58:53.271Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Payments.cs [Design]",
+              "DocumentMoniker": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Forms\\Payments.cs",
+              "RelativeDocumentMoniker": "Forms\\Payments.cs",
+              "ToolTip": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Forms\\Payments.cs [Design]",
+              "RelativeToolTip": "Forms\\Payments.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T16:39:06.058Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Payments.cs",
+              "DocumentMoniker": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Forms\\Payments.cs",
+              "RelativeDocumentMoniker": "Forms\\Payments.cs",
+              "ToolTip": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Forms\\Payments.cs",
+              "RelativeToolTip": "Forms\\Payments.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAcwEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:15:18.328Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Main.cs",
+              "DocumentMoniker": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Forms\\Main.cs",
+              "RelativeDocumentMoniker": "Forms\\Main.cs",
+              "ToolTip": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Forms\\Main.cs",
+              "RelativeToolTip": "Forms\\Main.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T14:05:31.673Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pet.cs",
+              "DocumentMoniker": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Pet.cs",
+              "RelativeDocumentMoniker": "Pet.cs",
+              "ToolTip": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Pet.cs",
+              "RelativeToolTip": "Pet.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:20:48.847Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Pets.Designer.cs",
+              "DocumentMoniker": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Forms\\Pets.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\Pets.Designer.cs",
+              "ToolTip": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Forms\\Pets.Designer.cs",
+              "RelativeToolTip": "Forms\\Pets.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T10:18:53.777Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Owners.cs [Design]",
+              "DocumentMoniker": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Forms\\Owners.cs",
+              "RelativeDocumentMoniker": "Forms\\Owners.cs",
+              "ToolTip": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Forms\\Owners.cs [Design]",
+              "RelativeToolTip": "Forms\\Owners.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T16:34:41.664Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Main.cs [Design]",
+              "DocumentMoniker": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Forms\\Main.cs",
+              "RelativeDocumentMoniker": "Forms\\Main.cs",
+              "ToolTip": "D:\\Github\u0027s Menna Projects\\Animal-Clinic-Management-System\\Forms\\Main.cs [Design]",
+              "RelativeToolTip": "Forms\\Main.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T13:16:01.814Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
